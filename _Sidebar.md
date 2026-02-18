@@ -1,9 +1,9 @@
 #### GENERALIDADES ####
-* [Descripción](descripcion]
+* [Descripción](descripcion)
 ***
 #### ANALISIS ####
 * [Requerimientos](requerimientos)
-* [Historias Usuario][historias_usuario]
+* [Historias Usuario](historias_usuario)
 ***
 #### DISEÑO ####
 * [Prototipo](Prototipo)
