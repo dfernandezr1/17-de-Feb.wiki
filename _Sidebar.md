@@ -1,10 +1,25 @@
 #### GENERALIDADES ####
 * [Descripción](descripcion)
+* [Objetivo del Proyecto](objetivo)
 ***
-#### ANALISIS ####
+
+#### ANÁLISIS ####
 * [Requerimientos](requerimientos)
-* [Historias Usuario](historias_usuario)
+* [Historias de Usuario](historias_usuario)
+* [Actores del Sistema](actores)
 ***
+
 #### DISEÑO ####
-* [Prototipo](Prototipo)
+* [Prototipo](prototipo)
+* [Arquitectura del Sistema](arquitectura)
+***
+
+#### DESARROLLO ####
+* [Tecnologías](tecnologias)
+* [Estructura del Proyecto](estructura)
+***
+
+#### RESULTADOS ####
+* [Reportes](reportes)
+* [Conclusiones](conclusiones)
 ***
