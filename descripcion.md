@@ -4,7 +4,7 @@ AgroRed es una plataforma web diseñada para transformar la forma en que se come
 
 El sistema surge como respuesta a las problemáticas tradicionales del sector agrícola, donde los intermediarios reducen significativamente las ganancias de los productores y dificultan el acceso a mercados formales. AgroRed propone un modelo de comercialización directa que permite a los campesinos ofrecer sus productos sin barreras, mejorando sus ingresos y fortaleciendo las economías locales.
 
-A través de la plataforma, los productores pueden registrar y publicar sus productos agrícolas indicando disponibilidad, precios, ubicación y características, mientras que los compradores —ya sean entidades gubernamentales, empresas o consumidores individuales— pueden explorar un catálogo organizado por región, comparar ofertas y realizar pedidos de manera sencilla.
+A través de la plataforma, los productores pueden registrar y publicar sus productos agrícolas indicando disponibilidad, precios, ubicación y características, mientras que los compradores ya sean entidades gubernamentales, empresas o consumidores individuales pueden explorar un catálogo organizado por región, comparar ofertas y realizar pedidos de manera sencilla.
 
 Uno de los enfoques principales de AgroRed es facilitar las compras institucionales, permitiendo que las gobernaciones adquieran productos directamente de los campesinos para programas sociales, promoviendo la transparencia, la trazabilidad y el desarrollo regional. Esto contribuye a reducir la dependencia de grandes distribuidores y fomenta una relación más equitativa entre el productor y el comprador.
 
